@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 固件开发"
+  short_description: "基于标准库或 HAL 实现串口、传感器、OLED 和运动控制"
+  default_prompt: "使用 $stm32f103c8t6-firmware 基于课程 10-2 读取 MPU6050 的设备 ID，补齐超时处理。"

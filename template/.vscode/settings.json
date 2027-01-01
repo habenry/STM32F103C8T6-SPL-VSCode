@@ -1,0 +1,9 @@
+{
+    "files.autoGuessEncoding": true,
+    "files.associations": { "*.h": "c" },
+    "search.exclude": { "**/build": true },
+    "cmake.cmakePath": "${env:LOCALAPPDATA}/stm32cube/bundles/cmake/4.4.3+st.1/bin/cmake.exe",
+    "cmake.useCMakePresets": "always",
+    "cmake.configureOnOpen": false,
+    "task.saveBeforeRun": "always"
+}

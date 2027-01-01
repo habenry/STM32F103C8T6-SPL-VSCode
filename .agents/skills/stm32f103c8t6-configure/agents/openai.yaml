@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 外设配置"
+  short_description: "核对 F103C8 引脚、时钟、定时器、ADC、DMA 和中断资源"
+  default_prompt: "使用 $stm32f103c8t6-configure 规划 TIM2 舵机和 ADC1 四路采样，检查引脚冲突并保留 SWD。"

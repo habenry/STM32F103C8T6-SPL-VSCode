@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 下载与校验"
+  short_description: "检查镜像地址、选择 ST-Link，执行经确认的下载与校验"
+  default_prompt: "使用 $stm32f103c8t6-flash 离线检查当前镜像和烧录地址，列出下载步骤，先不连接硬件。"

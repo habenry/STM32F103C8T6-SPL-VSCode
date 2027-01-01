@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "STM32: 附加调试 (ST-Link，不烧录)",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "STM32: 调试前比对固件",
+            "program": "${workspaceFolder}/build/firmware.elf",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "${env:LOCALAPPDATA}/stm32cube/bundles/gnu-gdb-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gdb.exe",
+            "miDebuggerServerAddress": "127.0.0.1:61234",
+            "debugServerPath": "${env:LOCALAPPDATA}/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin/ST-LINK_gdbserver.exe",
+            "debugServerArgs": "-d -g -p 61234 --frequency 1000 -cp \"${env:LOCALAPPDATA}/stm32cube/bundles/programmer/2.24.0+st.1/bin\"",
+            "serverStarted": "Waiting for debugger connection|Listening at:.*61234",
+            "serverLaunchTimeout": 15000,
+            "filterStdout": true,
+            "filterStderr": true,
+            "stopAtConnect": true,
+            "launchCompleteCommand": "None",
+            "hardwareBreakpoints": { "require": true, "limit": 6 },
+            "externalConsole": false
+        }
+    ]
+}

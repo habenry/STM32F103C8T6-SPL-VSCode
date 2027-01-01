@@ -1,0 +1,73 @@
+{
+  "profile": "STM32F103C8T6-SPL",
+  "vscode": "1.151.1",
+  "platform": "win32-x64",
+  "extensions": [
+    {
+      "id": "ms-vscode.cpptools-themes",
+      "version": "2.0.0",
+      "source": "gallery",
+      "pinned": true,
+      "preRelease": false,
+      "applicationScoped": false
+    },
+    {
+      "id": "ms-vscode.cpp-devtools",
+      "version": "0.9.3",
+      "source": "gallery",
+      "pinned": true,
+      "preRelease": false,
+      "applicationScoped": false
+    },
+    {
+      "id": "ms-vscode.cpptools-extension-pack",
+      "version": "1.5.1",
+      "source": "gallery",
+      "pinned": true,
+      "preRelease": false,
+      "applicationScoped": false
+    },
+    {
+      "id": "ms-vscode.cmake-tools",
+      "version": "1.25.10",
+      "source": "gallery",
+      "pinned": true,
+      "preRelease": false,
+      "applicationScoped": false
+    },
+    {
+      "id": "ms-vscode.cpptools",
+      "version": "1.36.0",
+      "source": "gallery",
+      "pinned": true,
+      "preRelease": true,
+      "applicationScoped": false
+    },
+    {
+      "id": "local-stm32.f103-spl-headers",
+      "version": "1.0.0",
+      "source": "vsix",
+      "pinned": true,
+      "preRelease": false,
+      "applicationScoped": false,
+      "file": "tools/f103-spl-headers-1.0.0.vsix",
+      "sha256": "f5eadc80e3672c104281e5c013f64c32e85a5b311dcd21c2fedc58f1e4b16169"
+    },
+    {
+      "id": "alefragnani.bookmarks",
+      "version": "14.2.0",
+      "source": "gallery",
+      "pinned": false,
+      "preRelease": false,
+      "applicationScoped": false
+    },
+    {
+      "id": "ms-ceintl.vscode-language-pack-zh-hans",
+      "version": "1.148.2026122615",
+      "source": "gallery",
+      "pinned": false,
+      "preRelease": false,
+      "applicationScoped": true
+    }
+  ]
+}

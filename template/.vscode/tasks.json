@@ -1,0 +1,52 @@
+{
+    "version": "2.0.0",
+    "options": { "cwd": "${workspaceFolder}" },
+    "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+    "problemMatcher": "$gcc",
+    "tasks": [
+        {
+            "label": "STM32: 编译",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "Build"],
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "STM32: 重新编译",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "Rebuild"]
+        },
+        {
+            "label": "STM32: 检查 ST-Link 连接",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "Check"],
+            "problemMatcher": []
+        },
+        {
+            "label": "STM32: 烧录并运行",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "Flash"],
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "STM32: 调试前比对固件",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "Compare"],
+            "hide": true
+        },
+        {
+            "label": "STM32: 复制为下一课",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-File", ".vscode/stm32.ps1", "CopyLesson", "${input:nextLesson}"],
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        { "id": "nextLesson", "type": "promptString", "description": "新文件夹名，例如 6-2_定时器外部时钟" }
+    ]
+}

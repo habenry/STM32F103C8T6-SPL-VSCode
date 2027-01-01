@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 工程管理"
+  short_description: "新建或接手 Keil 标准库与 CubeMX HAL 工程，保护已有代码"
+  default_prompt: "使用 $stm32f103c8t6-project 把江协 9-2 导入新的工作区子目录并验证基线构建。"

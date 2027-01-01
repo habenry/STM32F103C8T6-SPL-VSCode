@@ -1,0 +1,24 @@
+# Generated lessons can contain third-party firmware and personal course work.
+/lessons/
+/stm32vscode_project/
+/STM32F10x_StdPeriph_Lib*/
+/.stm32-offline-check/
+/.vscode/
+**/build/
+**/.cache/
+**/node_modules/
+**/__pycache__/
+*.pyc
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.zip
+*.lnk
+*.log
+*.vscdb*
+.env
+.env.*
+Thumbs.db
+desktop.ini

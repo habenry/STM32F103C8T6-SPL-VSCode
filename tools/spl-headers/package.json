@@ -1,0 +1,29 @@
+{
+  "name": "f103-spl-headers",
+  "displayName": "STM32F103 SPL - 快速引用头文件",
+  "description": "在标准库课程工程的编辑器右键菜单中插入器件或工程头文件。",
+  "version": "1.0.0",
+  "publisher": "local-stm32",
+  "private": true,
+  "files": ["extension.js", "README.md"],
+  "engines": { "vscode": "^1.85.0" },
+  "main": "./extension.js",
+  "activationEvents": ["workspaceContains:Start/stm32f10x.h"],
+  "capabilities": { "untrustedWorkspaces": { "supported": true } },
+  "contributes": {
+    "commands": [
+      { "command": "f103spl.insertDevice", "category": "STM32 SPL", "title": "插入 #include \"stm32f10x.h\"" },
+      { "command": "f103spl.insertHeader", "category": "STM32 SPL", "title": "选择工程头文件..." }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "f103spl.insertDevice", "when": "f103spl.active && !editorReadonly", "group": "navigation@0.1" },
+        { "command": "f103spl.insertHeader", "when": "f103spl.active && !editorReadonly", "group": "navigation@0.2" }
+      ],
+      "commandPalette": [
+        { "command": "f103spl.insertDevice", "when": "f103spl.active && !editorReadonly" },
+        { "command": "f103spl.insertHeader", "when": "f103spl.active && !editorReadonly" }
+      ]
+    }
+  }
+}

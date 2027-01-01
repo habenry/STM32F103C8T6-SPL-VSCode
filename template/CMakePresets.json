@@ -1,0 +1,18 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "f103",
+            "displayName": "STM32F103C8T6 | SPL | Arm GCC Debug",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build",
+            "environment": {
+                "PATH": "$penv{LOCALAPPDATA}/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin;$penv{LOCALAPPDATA}/stm32cube/bundles/ninja/1.13.2+st.1/bin;$penv{PATH}"
+            },
+            "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+        }
+    ],
+    "buildPresets": [
+        { "name": "f103", "configurePreset": "f103", "jobs": 6 }
+    ]
+}

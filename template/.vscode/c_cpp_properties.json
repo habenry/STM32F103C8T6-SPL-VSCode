@@ -1,0 +1,18 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "STM32F103C8T6",
+            "compilerPath": "${env:LOCALAPPDATA}/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc.exe",
+            "compilerArgs": ["-mcpu=cortex-m3", "-mthumb", "-mfloat-abi=soft"],
+            "intelliSenseMode": "windows-gcc-arm",
+            "cStandard": "gnu11",
+            "defines": ["STM32F10X_MD", "USE_STDPERIPH_DRIVER"],
+            "includePath": [
+                "${workspaceFolder}/Start", "${workspaceFolder}/Library", "${workspaceFolder}/User",
+                "${workspaceFolder}/System", "${workspaceFolder}/Hardware"
+            ],
+            "compileCommands": ["${workspaceFolder}/build/compile_commands.json"]
+        }
+    ]
+}

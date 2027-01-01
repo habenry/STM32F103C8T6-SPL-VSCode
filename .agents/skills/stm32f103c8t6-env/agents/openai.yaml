@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 环境与资料"
+  short_description: "查找本地手册、课程接线图及 Keil 和 CubeMX 开发工具"
+  default_prompt: "使用 $stm32f103c8t6-env 定位 8-2 的代码、接线图并检查当前电脑可用的工具链。"

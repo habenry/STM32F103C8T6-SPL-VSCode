@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 故障诊断"
+  short_description: "通过 Keil、GDB、异常栈和外设状态定位启动及通信故障"
+  default_prompt: "使用 $stm32f103c8t6-debug 分析现有 HardFault 现场和对应的 AXF，先不要复位设备。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "STM32F103C8T6 构建与检查"
+  short_description: "编译 Keil 或 GCC 工程，检查链接布局、向量和内存用量"
+  default_prompt: "使用 $stm32f103c8t6-build 编译当前目标，核对 Flash、RAM 和预留参数页，不烧录。"
